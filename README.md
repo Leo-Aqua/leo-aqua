@@ -1,3 +1,4 @@
+<img width="680" height="674" alt="RDT_20261230_2036344799295998843807961" src="https://github.com/user-attachments/assets/2f0c1176-07d5-41e0-8aee-068342b2f9fb" />
 
 <img height="100" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fseletronic.com.br%2Fwp-content%2Fuploads%2F2023%2F11%2FFileTux.svg-Wikimedia-Commons-1296x1536.png&f=1&ipt=a9cc6770b345c412cc5f4ce779d67cc3ccd93e85c0529baf0bb7a123357eea18"/>
 
